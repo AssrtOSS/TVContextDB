@@ -27,28 +27,31 @@ description: "File-based translation context for the TV series Harry Potter."
 | Hermione Granger | 赫敏·格兰杰 | Harry's best friend, Muggle-born witch |
 | Albus Dumbledore | 阿不思·邓布利多 | Hogwarts Headmaster, Harry's mentor |
 | Severus Snape | 西弗勒斯·斯内普 | Hogwarts Potions master, later Defence Against the Dark Arts |
-| Rubeus Hagrid | 鲁贝乌斯·海格 | Half-giant gamekeeper and Keeper of Keys at Hogwarts |
-| Minerva McGonagall | 米涅娃·麦格 | Transfiguration professor, Head of Gryffindor House, Deputy Headmistress |
+| Rubeus Hagrid | 鲁伯·海格 | Half-giant gamekeeper and Keeper of Keys at Hogwarts |
+| Minerva McGonagall | 米勒娃·麦格 | Transfiguration professor, Head of Gryffindor House, Deputy Headmistress |
 | Draco Malfoy | 德拉科·马尔福 | Slytherin student, Harry's rival |
 | Neville Longbottom | 纳威·隆巴顿 | Gryffindor student, Harry's classmate |
 | Lord Voldemort | 伏地魔 | Dark wizard, Harry's arch-enemy (also rendered 佛地魔 in some versions) |
-| James Potter | 詹姆斯·波特 | Harry's father |
+| James Potter | 詹姆·波特 | Harry's father |
 | Lily Potter | 莉莉·波特 | Harry's mother |
-| Vernon Dursley | 佛农·德思礼 | Harry's uncle, Muggle |
-| Petunia Dursley | 佩妮亚·德思礼 | Harry's aunt, Lily's sister |
+| Vernon Dursley | 弗农·德思礼 | Harry's uncle, Muggle |
+| Petunia Dursley | 佩妮·德思礼 | Harry's aunt, Lily's sister |
 | Dudley Dursley | 达力·德思礼 | Harry's cousin |
-| Quirinus Quirrell | 奎里纳斯·奇尔 | Defence Against the Dark Arts professor (season 1) |
-| Filius Flitwick | 菲立斯·福立 | Charms professor, Head of Ravenclaw House |
+| Quirinus Quirrell | 奎里纳斯·奇洛 | Defence Against the Dark Arts professor (season 1) |
+| Filius Flitwick | 菲利乌斯·弗立维 | Charms professor, Head of Ravenclaw House |
 | Pomona Sprout | 波莫娜·斯普劳特 | Herbology professor, Head of Hufflepuff House |
 | Cuthbert Binns | 卡斯伯特·宾斯 | History of Magic professor (ghost) |
-| Rolanda Hooch | 罗兰达·胡奇 | Flying instructor |
+| Rolanda Hooch | 罗兰达·霍琦 | Flying instructor |
 | Argus Filch | 阿格斯·费尔奇 | Hogwarts caretaker, Squib |
-| Poppy Pomfrey | 波比·琵琐 | Matron, Hogwarts hospital wing |
-| Peeves | 彼皮斯 | Poltergeist |
-| Nearly Headless Nick | 几乎没头尼克 | Gryffindor house ghost |
-| The Bloody Baron | 血腥男男爵 | Slytherin house ghost |
-| Griphook | 格里普钩 | Goblin at Gringotts |
+| Poppy Pomfrey | 波比·庞弗雷 | Matron, Hogwarts hospital wing |
+| Peeves | 皮皮鬼 | Poltergeist |
+| Nearly Headless Nick | 差点没头的尼克 | Gryffindor house ghost |
+| The Bloody Baron | 血人巴罗 | Slytherin house ghost |
+| Griphook | 拉环 | Goblin at Gringotts |
 | Dobby | 多比 | House-elf (season 2) |
+| Hedwig | 海德薇 | Harry's owl |
+| Scabbers | 斑斑 | Ron's rat |
+| Trevor | 莱福 | Neville's toad |
 
 ## Relationships
 
@@ -80,25 +83,31 @@ Across all seven planned seasons (one per novel), the arc follows Harry Potter f
 | Quidditch | 魁地奇 | Broomstick sport played at Hogwarts |
 | Hogwarts School of Witchcraft and Wizardry | 霍格沃茨魔法学校 | |
 | Diagon Alley | 对角巷 | |
-| Gringotts | 格兰芬多银行 → 格林戈茨 | Wizarding bank (use 格林戈茨, not Gryffindor) |
-| The Boy Who Lived | 活下来的男孩 | Epithet of Harry Potter |
+| Gringotts | 古灵阁 | Wizarding bank |
+| The Boy Who Lived | 大难不死的男孩 | Epithet of Harry Potter |
 | Philosopher's Stone | 魔法石 | Season 1 title object (also 魔法石 in most versions) |
 | Chamber of Secrets | 密室 | Season 2 title location |
 | Sorting Hat | 分院帽 | Sorts students into houses |
-| House-elf | 家庭小精灵 | Magical servant creatures, e.g. Dobby |
+| House-elf | 家养小精灵 | Magical servant creatures, e.g. Dobby |
 | Blood purity | 血统纯正 | Pure-blood ideology |
-| Muggle-born | 麻瓜出生 | Witch/wizard born to Muggle parents |
+| Muggle-born | 麻瓜出身 | Witch/wizard born to Muggle parents |
 | Mudblood | 泥巴种 | Derogatory slur for Muggle-borns |
-| He-Who-Must-Not-Be-Named | 不得不提的那个人 / 他 | Euphemism for Voldemort |
-| You-Know-Who | 你知道是谁 | Euphemism for Voldemort |
-| Auror | 追捕者 | Dark wizard catcher at the Ministry |
-| Portkey | 护钥 | Enchanted object for transport |
+| He-Who-Must-Not-Be-Named | 那个连名字都不能提的人 | Euphemism for Voldemort |
+| You-Know-Who | 神秘人 | Euphemism for Voldemort |
+| Auror | 傲罗 | Dark wizard catcher at the Ministry |
+| Portkey | 门钥匙 | Enchanted object for transport |
 | Apparition | 幻影移形 | Magical teleportation |
 | Patronus | 守护神 | Protective charm |
 | Horcrux | 魂器 | Object containing soul fragment |
-| Death Eater | 食死者 | Voldemort's followers |
+| Death Eater | 食死徒 | Voldemort's followers |
 | Order of the Phoenix | 凤凰社 | Dumbledore's anti-Voldemort organization |
-| Dumbledore's Army | 龙队 / 邓布利多军 | Student defence group |
+| Dumbledore's Army | 邓布利多军 | Student defence group |
+| The Daily Prophet | 预言家日报 | Wizarding newspaper |
+| Chocolate Frog | 巧克力蛙 | Wizarding sweet with collectible cards |
+| Flobberworm | 弗洛伯毛虫 | Boring magical worm |
+| Smeltings | 斯梅廷中学 | Dudley's Muggle boarding school |
+| Platform 9¾ | 9¾站台 | Hogwarts Express platform |
+| Hogwarts Express | 霍格沃茨特快列车 | Train to Hogwarts |
 
 ## Speaking Styles
 
